@@ -12,7 +12,7 @@ Model containing information for courses
 `is_multi_listed`|`boolean`|Whether or not the course is offered jointly with another department (see https://www.registrar.ucla.edu/Academics/Course-Descriptions/Course-Numbering-and-Description-Guide)
 
 ## Methods
-`to_jsons(term: str) -> str` Returns a JSON Object encoded string whose structure matches the requirements to request a course's details
+`to_jsons(term: str) -> str` Returns a JSON Object encoded string whose structure matches the requirements to request a section's details
 
 `get_token()` Returns the course's token as a Base64 string
 
