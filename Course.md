@@ -1,4 +1,4 @@
-Model for courses
+Model containing information for courses
 
 |name|type|desc|
 |---|---|---|
