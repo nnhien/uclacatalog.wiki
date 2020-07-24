@@ -221,5 +221,4 @@ Returns a list of root level sections for the specified course, or an empty list
 ###### NOTE: Currently the `options` parameter is ignored. It is specified to provide a stable function signature since it will eventually be supported
 
 ### Models
-[Course](https://github.com/nnhien/uclacatalog/wiki/Course)
-[Section](https://github.com/nnhien/uclacatalog/wiki/Section)
+[Course](https://github.com/nnhien/uclacatalog/wiki/Course) | [Section](https://github.com/nnhien/uclacatalog/wiki/Section)
