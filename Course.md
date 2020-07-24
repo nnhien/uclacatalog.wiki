@@ -1,6 +1,6 @@
 Model containing information for courses
 
-|name|type|desc|
+|field|type|desc|
 |---|---|---|
 `subj_area`|`string`|A legal subject area as specified in api.py
 `ctlg_no`|`string`|The integer component of a catalog number
@@ -57,3 +57,16 @@ Model containing information for courses
         0151B M COMSCI0151BM 
 
 `get_token()`: Returns the course's token as a Base64 string
+
+## Example
+The model for Computer Science M171L would be:
+|field|value|
+|---|---|
+`subj_area`|`COM SCI`
+`ctlg_no`|`171`
+`seq_no`|`L`
+`title`|`Data Communication Systems Laboratory`
+`desc`|`(Same as Electrical and Computer Engineering M171L.) Laboratory, four to eight hours; outside study, two to four hours. Recommended preparation: course M152A. Limited to seniors. Not open to students with credit for course M117. Interpretation of analog-signaling aspects of digital systems and data communications through experience in using contemporary test instruments to generate and display signals in relevant laboratory setups. Use of oscilloscopes, pulse and function generators, baseband spectrum analyzers, desktop computers, terminals, modems, PCs, and workstations in experiments on pulse transmission impairments, waveforms and their spectra, modem and terminal characteristics, and interfaces. Letter grading.`
+`units`|`2.0 to 4.0`
+`is_concurrent`|`false`
+`is_multi_listed`|`true`
