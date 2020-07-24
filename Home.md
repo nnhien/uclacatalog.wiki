@@ -8,8 +8,11 @@ This is some short documentation for the library and the available models.
 
 #### Divisions
 `ALL_DIV = 'all'`
+
 `LOWER_DIV = 'lower'`
+
 `UPPER_DIV = 'upper'`
+
 `GRAD_DIV = 'graduate'`
 
 #### Subject Areas
