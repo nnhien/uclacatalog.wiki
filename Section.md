@@ -43,7 +43,7 @@ Model for course sections (lectures, discussions, and labs). A subclass of the E
 For course sections, tokens are used to fetch discussion sections. They follow mostly the same format as their course
 counterparts, with one difference:
 
-`XXXXAABBID_DEPTXXXXABB`
+`XXXXAABBID_DEPTXXXXAABB`
 
 Where `ID` is the value of the section's `id` field
 
