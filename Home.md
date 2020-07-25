@@ -207,6 +207,8 @@ LEGAL_SA = {
 
 ### Methods
 
+All methods are under the `api` module
+
 ##### `def fetch_catalog(subj_area: str, [div: str]) -> List[Course]`
 Returns a list of all courses in the specified division, or all divisions if unspecified, for the specified subject area. (See [Courses](https://github.com/nnhien/uclacatalog/wiki/Course) for response structure)
 
