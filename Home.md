@@ -217,10 +217,8 @@ Returns list of courses in the specified subject area that contain the specified
 
 Catalog numbers do not neccessarily have to be integers. For example, for Computer Science M171L, `M171L` is a perfectly legal value for a catalog number and may be useful to further refine the results. It is important to note that, in contrast, the `ctlg_no` field in `Course` is an `int` and any modifiers on the full catalog numbers are indicated in their related fields. This design choice was to make parsing the token easier.
 
-##### `def fetch_sections(course: Course, term: str, [options: FilterOptions]) -> List[Section]`
-Returns a list of root level sections for the specified `course` during the specified academic `term`, or an empty list if no sections could be found.
-
-###### NOTE: Currently the `options` parameter is ignored. It is specified to provide a stable function signature since it will eventually be supported
+##### `def fetch_sections(course: Course, term: str) -> List[Section]`
+Returns a list of root level sections for the specified `course` during the specified academic `term`, or an empty list if no sections could be foun
 
 ### Models
 [Course](https://github.com/nnhien/uclacatalog/wiki/Course) | [Section](https://github.com/nnhien/uclacatalog/wiki/Section)
