@@ -57,7 +57,7 @@ The model for Lecture 1 of Computer Science 31 in Fall 2020 would be:
 |`location`|`Online - Recorded`|
 |`course`|`<Course Object>`|
 |`id`|`187093200`|
-|`sec_no`|` 001`|
+|`sec_no`|` 001`|
 |`term`|`20F`|
 |`type`|`lecture`|
 |`enrollable`|`True`|
